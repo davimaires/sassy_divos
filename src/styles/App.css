@@ -1,0 +1,8 @@
+body {
+  background: lightblue;
+  display: flex;
+  justify-content: center;
+}
+body button {
+  background: rgb(72, 106, 158);
+}/*# sourceMappingURL=App.css.map */
